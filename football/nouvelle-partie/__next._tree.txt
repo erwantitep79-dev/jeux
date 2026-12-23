@@ -2,4 +2,4 @@
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"nouvelle-partie","h":96,"c":"$Q2"}]]
-0:{"b":"xFTWGlhdIdKqMEMyUSysD","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"_od_SUbAqG9sE2FJ_n5mP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
