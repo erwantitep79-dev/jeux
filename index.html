@@ -2,77 +2,19 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Football, rugby, basket : trois jeux de gestion</title>
-<meta name="description" content="Dirigez un club de football, un club de rugby ou une franchise de basket pendant des décennies. Jeux solo gratuits, dans le navigateur, sans compte ni installation.">
-<meta name="theme-color" content="#0d1110">
-<meta property="og:title" content="Football, rugby, basket : choisissez votre sport">
-<meta property="og:description" content="Trois jeux de gestion solo et gratuits, dans le navigateur.">
-<meta property="og:image" content="https://erwantitep79-dev.github.io/jeux/apercu.png">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="fr_FR">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Nouvelle adresse : Ultimate Sport Manager</title>
+<link rel="canonical" href="https://ultimate-sport-manager.github.io/">
+<meta http-equiv="refresh" content="0; url=https://ultimate-sport-manager.github.io/">
 <link rel="icon" href="icone.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="icone-180.png">
-<link rel="preload" href="police/archivo.woff2" as="font" type="font/woff2" crossorigin>
 <style>
-@font-face { font-family: Archivo; src: url(police/archivo.woff2) format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
-* { box-sizing: border-box; margin: 0; }
-html { background: #0d1110; color: #f3f1ec; color-scheme: dark; -webkit-text-size-adjust: 100%; }
-body { display: flex; flex-direction: column; min-height: 100dvh; font: 1rem/1.45 Archivo, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
-h1, h2 { font-weight: 800; font-stretch: 118%; line-height: 1; }
-header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.6rem 2rem; padding: clamp(1.4rem, 3vw, 2.2rem) clamp(1.1rem, 2.6vw, 2.4rem); }
-h1 { font-size: clamp(1.75rem, 3.6vw, 2.7rem); letter-spacing: -0.025em; text-wrap: balance; }
-header p { color: #c3c8c4; }
-main { flex: 1; display: grid; grid-template-columns: repeat(3, 1fr); }
-.sport { position: relative; display: flex; flex-direction: column; justify-content: flex-end; min-height: 27rem; overflow: hidden; padding: clamp(1.1rem, 2.6vw, 2.4rem); background: var(--fond); color: #fff; text-decoration: none; transition: background-color 0.2s; }
-.sport svg { position: absolute; top: 0; left: 0; width: 100%; height: calc(100% - 15rem); fill: none; stroke: #fff; stroke-width: 5; opacity: 0.4; transition: opacity 0.2s; }
-.basket svg { mask-image: linear-gradient(to bottom, #000 72%, transparent); }
-.sport h2 { position: relative; font-size: clamp(2.1rem, 4.4vw, 3.9rem); letter-spacing: -0.03em; }
-.sport p { position: relative; max-width: 25ch; margin-top: 0.7rem; font-size: 1.05rem; text-wrap: pretty; }
-.sport span { position: relative; align-self: flex-start; margin-top: 1.3rem; padding: 0.7rem 1.25rem; border-radius: 7px; background: #fff; color: var(--fond); font-weight: 700; }
-.sport:hover { background: color-mix(in oklab, var(--fond), #fff 7%); }
-.sport:hover svg, .sport:focus-visible svg { opacity: 0.75; }
-.sport:focus-visible { outline: 3px solid #fff; outline-offset: -7px; }
-.foot { --fond: #187749; }
-.rugby { --fond: #8b2530; }
-.basket { --fond: #a64c12; }
-footer { display: grid; gap: 0.2rem; padding: 1.1rem clamp(1.1rem, 2.6vw, 2.4rem) calc(1.1rem + env(safe-area-inset-bottom)); color: #a3aba6; font-size: 0.84rem; }
-@media (max-width: 47.99rem) {
-  main { grid-template-columns: none; }
-  .sport { min-height: 13.5rem; }
-  .sport svg { left: auto; right: -16%; width: 74%; height: 100%; mask-image: linear-gradient(to right, transparent 8%, #000 42%); }
-}
-@media (prefers-reduced-motion: reduce) { .sport, .sport svg { transition: none; } }
+html { background: #0d1110; color: #f3f1ec; color-scheme: dark; }
+body { display: grid; align-content: center; min-height: 100dvh; max-width: 40rem; margin: auto; padding: 1.5rem; font: 1rem/1.5 system-ui, sans-serif; }
+a { color: #fff; }
 </style>
 </head>
 <body>
-<header>
-  <h1>Choisissez votre sport</h1>
-  <p>Trois jeux de gestion solo et gratuits, dans le navigateur, sans compte.</p>
-</header>
-<main>
-  <a class="sport foot" href="football/">
-    <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M-400 200H800"/><circle cx="200" cy="200" r="124"/><circle cx="200" cy="200" r="7" fill="#fff"/></svg>
-    <h2>Football</h2>
-    <p>288 clubs dans cinq pays et trois divisions.</p>
-    <span>Jouer au football</span>
-  </a>
-  <a class="sport rugby" href="rugby/">
-    <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><path d="M-400 372H800"/><path d="M122-300v672M278-300v672M122 262h156" stroke-width="12"/></svg>
-    <h2>Rugby</h2>
-    <p>168 clubs dans cinq pays et trois divisions.</p>
-    <span>Jouer au rugby</span>
-  </a>
-  <a class="sport basket" href="basketball/">
-    <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMin slice" aria-hidden="true"><path d="M-400 14H800M97 14v234h206V14M-83 14v52a283 283 0 0 0 566 0V14"/><circle cx="200" cy="248" r="76"/><path d="M162 58h76" stroke-width="9"/><circle cx="200" cy="80" r="17"/></svg>
-    <h2>Basket</h2>
-    <p>68 franchises réparties dans trois ligues.</p>
-    <span>Jouer au basket</span>
-  </a>
-</main>
-<footer>
-  <p>Vos parties restent sur cet appareil. Aucune publicité, aucune mesure d’audience.</p>
-  <p>Site édité à titre non professionnel. Hébergeur : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
-</footer>
+<p>Le site a une nouvelle adresse : <a href="https://ultimate-sport-manager.github.io/">ultimate-sport-manager.github.io</a></p>
 </body>
 </html>
