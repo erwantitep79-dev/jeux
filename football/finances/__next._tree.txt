@@ -1,6 +1,0 @@
-:HL["/jeux/football/_next/static/chunks/2oj2vsrcx5jpy.css","style"]
-:HC["/",""]
-3:[["children",{"s":"__PAGE__","h":160}]]
-2:[["children",{"s":"finances","h":96,"c":"$Q3"}]]
-1:[["children",{"s":"(jeu)","h":96,"c":"$Q2"}]]
-0:{"b":"_od_SUbAqG9sE2FJ_n5mP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
